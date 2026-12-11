@@ -1,0 +1,17 @@
+{
+  "name": "dhondooo-non-developer-mode",
+  "owner": {
+    "name": "Yasir Ali"
+  },
+  "metadata": {
+    "description": "Set a repo up so teammates who do not code can use Claude Code safely: plain-language /setup and /start commands, a CLAUDE.md section for working with them, and permission rules that block edits to anything only a developer should touch.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "non-developer-mode",
+      "source": "./",
+      "description": "Set a repo up so teammates who do not code can use Claude Code safely: plain-language /setup and /start commands, a CLAUDE.md section for working with them, and permission rules that block edits to anything only a developer should touch."
+    }
+  ]
+}

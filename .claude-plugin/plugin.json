@@ -1,0 +1,9 @@
+{
+  "name": "non-developer-mode",
+  "version": "1.0.0",
+  "description": "Set a repo up so teammates who do not code can use Claude Code safely: plain-language /setup and /start commands, a CLAUDE.md section for working with them, and permission rules that block edits to anything only a developer should touch.",
+  "author": {
+    "name": "Yasir Ali"
+  },
+  "license": "MIT"
+}
